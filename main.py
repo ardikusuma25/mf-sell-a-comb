@@ -10,8 +10,8 @@ import os
 from pathlib import Path
 
 PITCH = (
-    "For sale: one whistle, $3 — for the mime who already has everything "
-    "except a way to shout for help."
+    "Scented candles, $5 each, fresh stock - for the skunk who wants, "
+    "just once, to be the best smell in the room."
 )
 
 OUTPUT_DIR_ENV = "MAKEFUN_OUTPUT_DIR"
